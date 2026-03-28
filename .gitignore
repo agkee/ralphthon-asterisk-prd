@@ -1,0 +1,6 @@
+# Ralph managed ignores
+.env
+.env.local
+.env.ralph
+__pycache__/
+*.pyc
